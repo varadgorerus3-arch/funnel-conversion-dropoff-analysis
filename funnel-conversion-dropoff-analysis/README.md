@@ -4,7 +4,9 @@
 
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Jupyter` · `Lovable (React + Recharts)`
 
-![Dashboard overview](images/dashboard_overview.png)
+### 👉 [Open the live dashboard](https://shopkart-funnel-analytics.lovable.app)
+
+[![Dashboard overview](images/dashboard_1_kpis_funnel.jpg)](https://shopkart-funnel-analytics.lovable.app)
 
 ---
 
@@ -89,7 +91,13 @@ Full brief: [`01_problem_statement.md`](01_problem_statement.md)
 
 ## Dashboard
 
-**Live dashboard:** _link added after publishing_
+**Live dashboard:** **https://shopkart-funnel-analytics.lovable.app**
+
+| | |
+|---|---|
+| ![KPIs and funnel](images/dashboard_1_kpis_funnel.jpg) | ![Channels](images/dashboard_2_channels.jpg) |
+| ![Checkout and payment](images/dashboard_3_checkout_payment.jpg) | ![Trends and time to convert](images/dashboard_4_time.jpg) |
+| ![Revenue sizing](images/dashboard_5_revenue.jpg) | ![Insights and recommendations](images/dashboard_6_insights.jpg) |
 
 Filter by date (before, during or after the Diwali sale), device, traffic source, city tier, user type and app version. Every KPI and chart updates instantly. Try **Device = Android + App version = 5.2** to watch UPI success collapse.
 

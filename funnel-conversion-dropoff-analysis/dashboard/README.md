@@ -2,7 +2,7 @@
 
 An interactive dashboard built with [Lovable](https://lovable.dev) from the cleaned dataset.
 
-- **Live app:** see the link in the main [README](../README.md#dashboard)
+- **Live app:** https://shopkart-funnel-analytics.lovable.app
 - **Prompt used to build it:** [`lovable_prompt.md`](lovable_prompt.md). The whole app came from this one prompt, and no fix-ups were needed.
 - **Data it loads:** [`dashboard_sessions.csv`](dashboard_sessions.csv) (the cleaned data with only the columns the dashboard needs)
 
